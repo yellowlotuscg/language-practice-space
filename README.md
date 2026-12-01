@@ -53,8 +53,7 @@ On the live site that function calls Workers AI, model `@cf/deepseek-ai/deepseek
 
 ## GitHub Pages
 
-GitHub Pages publishes the `main` branch from the repository root. `index.html` is the page it serves. The `CNAME` file sets the custom domain to `https://yellowlotuscg.github.io/language-practice-space/`. Leave both files in the root.root.
-
+GitHub Pages publishes the `main` branch from the repository root, and `index.html` is the page it serves. Keep it in the root.
 [https://yellowlotuscg.github.io/language-practice-space/](https://yellowlotuscg.github.io/language-practice-space/) redirects to that domain. There is no separate Pages build workflow.
 
 ## License
