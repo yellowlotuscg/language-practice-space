@@ -4,7 +4,7 @@ A small browser app for practicing one useful sentence at a time in Spanish, Man
 
 You choose a language, read a starter phrase with a pronunciation guide, write a short reply, and compare it with a model answer. Replies you save stay in this browser. The page loads the Inter font from Google Fonts. Asking the DeepSeek coach is the only request the app sends to its own server.
 
-The live site is [https://language.yellowlotuscg.com](https://language.yellowlotuscg.com).
+The live site is [https://yellowlotuscg.github.io/language-practice-space/](https://yellowlotuscg.github.io/language-practice-space/).
 
 This repository is the public practice surface: phrase packs, pronunciation notes, answers saved on the device, and the coach endpoint. It does not include private product architecture.
 
@@ -53,7 +53,7 @@ On the live site that function calls Workers AI, model `@cf/deepseek-ai/deepseek
 
 ## GitHub Pages
 
-GitHub Pages publishes the `main` branch from the repository root. `index.html` is the page it serves. The `CNAME` file sets the custom domain to `language.yellowlotuscg.com`. Leave both files in the root.
+GitHub Pages publishes the `main` branch from the repository root. `index.html` is the page it serves. The `CNAME` file sets the custom domain to `https://yellowlotuscg.github.io/language-practice-space/`. Leave both files in the root.root.
 
 [https://yellowlotuscg.github.io/language-practice-space/](https://yellowlotuscg.github.io/language-practice-space/) redirects to that domain. There is no separate Pages build workflow.
 
